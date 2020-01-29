@@ -5,5 +5,5 @@
 
 # Contenidos de la Wiki de Pixel Pong:
 
-* [Manual de usuario]()
+* [Manual de usuario](https://github.com/rgonzalezm72/PongGame_Roberto_Gonzalez_Martin/wiki/Manual-de-usuario)
 * [Página web del autor](https://github.com/rgonzalezm72)
